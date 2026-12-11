@@ -21,7 +21,7 @@ COMMIT_SHA1=$3
 # If the commit message already contains content then the developer
 # is probably using his or her own template.  In which case we do not
 # trample over it.  We test for a pre-existing template by reading
-# the first line of the commit message this hook recieved, and check
+# the first line of the commit message this hook received, and check
 # so see if it is an empty string (apply our template) or not (leave
 # the message alone).
 TITLE_LINE=$(head -n1 $COMMIT_MESSAGE)
